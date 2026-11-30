@@ -2,27 +2,28 @@
 I'm Raine, a Sydney, Australia based programmer. I have been coding games for 5+ years and been playing them since I can remember! I love creating systems and tools that makes the work of others easier and solving the complex problems for them.
 
 ## Languages & Tools
-**- C / C++**
-**- GLSL & HLSL**
-**- Git, Perforce**
-**- JetBrains Rider, Visual Studio, VS Code**
-**- Unreal Engine 5, Godot**
+- **C / C++**
+- **GLSL & HLSL**
+- **Git, Perforce**
+- **JetBrains Rider, Visual Studio, VS Code**
+- **Unreal Engine 5, Godot**
 
 ## Current Projects
 <img width="1728" height="360" alt="StarcrossedBannerGithub_1728x360" src="https://github.com/user-attachments/assets/9d605130-9a82-4e1b-90c2-77efae20d721" />
-Search for your lost lover in ***Starcrossed***. Use the red string of fate to traverse an abstract environment in this 3D platformer. Explore this plane of memories to reunite with your soul mate.
-
+Search for your lost lover in Starcrossed. Use the red string of fate to traverse an abstract environment in this 3D platformer. Explore this plane of memories to reunite with your soul mate.
 
 Some of my main contributions to this project was the Red String of Fate movement mechanics, VFX, Custom Rendering, and FMOD® Integration.
 
 Roles:
-*- Gameplay Programmer*
-*- Graphics Programmer*
-*- Technical Artist*
-*- UI/UX Programmer*
-*- Audio Programmer*
+- *Gameplay Programmer*
+- *Graphics Programmer*
+- *Technical Artist*
+- *UI/UX Programmer*
+- *Audio Programmer*
+
 
 **Check out the project on [itch.io!](https://tiny-ghost-games.itch.io/starcrossed)**
+
 <img width="640" height="360" alt="StarcrossedPhoto1Github_640x360" src="https://github.com/user-attachments/assets/c87d1418-9ced-41f1-bd81-c3ea11aa829b" />
 
 ---
