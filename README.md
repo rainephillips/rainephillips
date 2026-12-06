@@ -1,15 +1,17 @@
 ## Hiya!
 I'm Raine, a Sydney, Australia based programmer. I have been coding games for 5+ years and been playing them since I can remember! I love creating systems and tools that makes the work of others easier and solving the complex problems for them.
 
-## Languages & Tools
-- **C / C++**
-- **GLSL & HLSL**
-- **Git, Perforce**
-- **JetBrains Rider, Visual Studio, VS Code**
-- **Unreal Engine 5, Godot**
+## Skills & Software
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=c,cpp,python"/><br/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=unrealengine,godot"/><br/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=git,gitbash,github,visualstudio,vscode,rider"/>
+</p>
 
 ## Current Projects
-<img width="1728" height="360" alt="StarcrossedBannerGithub_1728x360" src="https://github.com/user-attachments/assets/9d605130-9a82-4e1b-90c2-77efae20d721" />
+<p align="center">
+  <img width="1728" height="360" alt="StarcrossedBannerGithub_1728x360" src="https://github.com/user-attachments/assets/9d605130-9a82-4e1b-90c2-77efae20d721" />
+</p>
 Search for your lost lover in Starcrossed. Use the red string of fate to traverse an abstract environment in this 3D platformer. Explore this plane of memories to reunite with your soul mate. 
 <br />
 <br />
@@ -30,8 +32,9 @@ Roles:
 <img width="640" height="360" alt="StarcrossedPhoto1Github_640x360" src="https://github.com/user-attachments/assets/c87d1418-9ced-41f1-bd81-c3ea11aa829b" />
 
 ---
-
-<img width="1445" height="360" alt="MoonlightBannerGithub_1445x360" src="https://github.com/user-attachments/assets/50713df0-5624-40cd-87ce-5dbfdf4ce22c" />
+<p align="center">
+  <img width="1445" height="360" alt="MoonlightBannerGithub_1445x360" src="https://github.com/user-attachments/assets/50713df0-5624-40cd-87ce-5dbfdf4ce22c" />
+</p>
 Moonlight is a custom scripting language designed to be used for dialogue systems in games and visual novels. Designed to be easy to read and program for, while also have the capability of more complex programming.  
 <br />
 <br />
