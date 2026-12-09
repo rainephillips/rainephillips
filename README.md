@@ -1,6 +1,5 @@
 ## Hiya!
-I'm Raine, a Sydney, Australia based programmer. I have been coding games for 5+ years and been playing them since I can remember! I love creating systems and tools that makes the work of others easier and solving the complex problems for them.
-
+I'm Raine, a Sydney, Australia based programmer. I have been coding games for 5+ years and been playing them since I can remember! My particular interest lays in graphics programming as well as systems and tools development, where I get to solve complex problems and make it easier for others to use.
 ## Skills & Software
   <h4>Languages</h4>
   <p>
