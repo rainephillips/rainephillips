@@ -35,9 +35,13 @@ Search for your lost lover in Starcrossed. Use the red string of fate to travers
 For this project I was the lead Gameplay, Graphics and UI/UX Programmer. Some of my main contributions to this project was the Player Movement Mechanics (Tethering, Grappling, Ziplining), Custom Shaders such as the custom shading model and Kuwahara painting filter, and FMOD® Integration for the dynamic soundtrack and ambience. 
 </p>
 
-**Check out the project on [itch.io!](https://tiny-ghost-games.itch.io/starcrossed)**
+<p align = "center">
+  <img width="360" height="360" alt="Starcrossed" src="./assets/SC_Movement.gif"/>
+  <img width="480" height="480" alt="Starcrossed" src="./assets/StarcrossedMainCharacterLighting.gif"/>
+</p>
 
-<img width="640" height="360" alt="Starcrossed" src="https://github.com/user-attachments/assets/c87d1418-9ced-41f1-bd81-c3ea11aa829b" />
+
+**Check out the project on [itch.io!](https://tiny-ghost-games.itch.io/starcrossed)**
 
 ---
 <p align="center">
