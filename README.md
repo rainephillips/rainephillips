@@ -32,16 +32,14 @@ I'm Raine, a Sydney, Australia based programmer. I have been coding games for 5+
 </p>
 <p>
 Search for your lost lover in Starcrossed. Use the red string of fate to traverse an abstract environment in this 3D platformer. Explore this plane of memories to reunite with your soul mate.<br/><br/>
+<b>Check out the project on <a href="https://tiny-ghost-games.itch.io/starcrossed">itch.io!</a></b><br/><br/>
 For this project I was the lead Gameplay, Graphics and UI/UX Programmer. Some of my main contributions to this project was the Player Movement Mechanics (Tethering, Grappling, Ziplining), Custom Shaders such as the custom shading model and Kuwahara painting filter, and FMOD® Integration for the dynamic soundtrack and ambience. 
 </p>
 
 <p align = "center">
-  <img width="360" height="360" alt="Starcrossed" src="./assets/SC_Movement.gif"/>
-  <img width="480" height="480" alt="Starcrossed" src="./assets/StarcrossedMainCharacterLighting.gif"/>
+  <img width="360" height="360" alt="Starcrossed" src="https://raw.githubusercontent.com/rainephillips/rainephillips/refs/heads/main/assets/gifs/SC_Movement.gif"/>
+  <img width="360" height="360" alt="Starcrossed" src="https://raw.githubusercontent.com/rainephillips/rainephillips/refs/heads/main/assets/gifs/StarcrossedMainCharacterLighting.gif"/>
 </p>
-
-
-**Check out the project on [itch.io!](https://tiny-ghost-games.itch.io/starcrossed)**
 
 ---
 <p align="center">
