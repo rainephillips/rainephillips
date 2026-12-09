@@ -2,38 +2,46 @@
 I'm Raine, a Sydney, Australia based programmer. I have been coding games for 5+ years and been playing them since I can remember! I love creating systems and tools that makes the work of others easier and solving the complex problems for them.
 
 ## Skills & Software
-<p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=c,cpp,python"/><br/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=unrealengine,godot"/><br/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=git,gitbash,github,visualstudio,vscode,rider"/>
-</p>
+  <h4>Languages</h4>
+  <p>
+    <img src="https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white"/>
+    <img src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff"/>
+  </p>
+  <h4>Engines</h4>
+  <p>
+    <img src="https://img.shields.io/badge/Unreal%20Engine-%23313131.svg?logo=unrealengine&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Godot-%23FFFFFF.svg?logo=godot-engine"/>
+  </p>
+  <h4>Tools & Frameworks</h4>
+  <p>
+    <img src="https://img.shields.io/badge/OpenGl-5487A6?logo=OpenGl&logoColor=fff"/>
+    <br/>
+    <img src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=white"/>
+    <img src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Rider-000?logo=rider&logoColor=fff"/>
+    <br/>
+    <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff"/>
+    <img src="https://img.shields.io/badge/Perforce-404040?logo=perforce&logoColor=fff"/> 
+  </p>
 
 ## Current Projects
 <p align="center">
-  <img width="1728" height="360" alt="StarcrossedBannerGithub_1728x360" src="https://github.com/user-attachments/assets/9d605130-9a82-4e1b-90c2-77efae20d721" />
+  <img width="1728" height="360" alt="Starcrossed" src="https://github.com/user-attachments/assets/9d605130-9a82-4e1b-90c2-77efae20d721" />
 </p>
-Search for your lost lover in Starcrossed. Use the red string of fate to traverse an abstract environment in this 3D platformer. Explore this plane of memories to reunite with your soul mate. 
-<br />
-<br />
-Some of my main contributions to this project was the Red String of Fate movement mechanics, VFX, Custom Rendering, and FMOD® Integration. 
-<br />
-<br />
-
-Roles:
-- *Gameplay Programmer*
-- *Graphics Programmer*
-- *Technical Artist*
-- *UI/UX Programmer*
-- *Audio Programmer*
-
+<p>
+Search for your lost lover in Starcrossed. Use the red string of fate to traverse an abstract environment in this 3D platformer. Explore this plane of memories to reunite with your soul mate.<br/><br/>
+For this project I was the lead Gameplay, Graphics and UI/UX Programmer. Some of my main contributions to this project was the Player Movement Mechanics (Tethering, Grappling, Ziplining), Custom Shaders such as the custom shading model and Kuwahara painting filter, and FMOD® Integration for the dynamic soundtrack and ambience. 
+</p>
 
 **Check out the project on [itch.io!](https://tiny-ghost-games.itch.io/starcrossed)**
 
-<img width="640" height="360" alt="StarcrossedPhoto1Github_640x360" src="https://github.com/user-attachments/assets/c87d1418-9ced-41f1-bd81-c3ea11aa829b" />
+<img width="640" height="360" alt="Starcrossed" src="https://github.com/user-attachments/assets/c87d1418-9ced-41f1-bd81-c3ea11aa829b" />
 
 ---
 <p align="center">
-  <img width="1445" height="360" alt="MoonlightBannerGithub_1445x360" src="https://github.com/user-attachments/assets/50713df0-5624-40cd-87ce-5dbfdf4ce22c" />
+  <img width="1445" height="360" alt="Moonlight" src="https://github.com/user-attachments/assets/50713df0-5624-40cd-87ce-5dbfdf4ce22c" />
 </p>
 Moonlight is a custom scripting language designed to be used for dialogue systems in games and visual novels. Designed to be easy to read and program for, while also have the capability of more complex programming.  
 <br />
